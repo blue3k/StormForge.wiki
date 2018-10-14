@@ -19,7 +19,7 @@ Do regular git clone process. After clone, you need to download files in LFS sto
 1. Open command line.
 2. Move to a folder you want to download. 
 3. Run git clone https://github.com/blue3k/StormForge.git
-4. Run GitLFSFetch.cmd if you are not familiar with LFS system.
+4. You can do lfs fetch and pull by yourself, bit if you are not familiar with LFS system simply run GitLFSFetch.cmd. 
  
 # Build
 1. Building 3rd party libraries. StormForge3rdParties.sln
