@@ -14,11 +14,13 @@
     * Git LFS: https://git-lfs.github.com/
 
 
-# Download from git
+# Download source from git
 Do regular git clone process. After clone, you need to download files in LFS storage.
 1. Open command line.
 2. Move to a folder you want to download. 
 3. Run git clone https://github.com/blue3k/StormForge.git
 4. Run GitLFSFetch.cmd if you are not familiar with LFS system.
  
-
+# Build
+1. Building 3rd party libraries. StormForge3rdParties.sln
+2. Open Main Solution. StormForge.sln
