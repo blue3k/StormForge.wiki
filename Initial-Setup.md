@@ -20,6 +20,10 @@ Do regular git clone process. After clone, you need to download files in LFS sto
 2. Move to a folder you want to download. 
 3. Run git clone https://github.com/blue3k/StormForge.git
 4. You can do lfs fetch and pull by yourself, bit if you are not familiar with LFS system simply run GitLFSFetch.cmd. 
+5. Update submodule. StormForge uses modified ATF(https://github.com/blue3k/ATF.git) system for tools. Could be more in the future. 
+    * To initialize submodules, run GitSubmoduleInit.cmd
+    * To update submodule files, run GitSubmoduleUpdate.cmd
+    * To need to update latest submodule change, run GitSubmoduleUpdateCheckpoint.cmd
  
 # Build
 1. Building 3rd party libraries. StormForge3rdParties.sln
