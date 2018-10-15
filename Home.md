@@ -1,1 +1,22 @@
 Welcome to the StormForge wiki!
+
+StormForge is a base system for game supporting Windows, Android, and working on Linux support.
+For now it's in development and only have system wrapper with useful middle wares, implementations of algorithms and tools. On one day, I hope it became a nice in-house engine.
+
+For now, StormForge covers,
+1. Hierarchical Memory management. Hierarchical memory management gives you better track of memory ownership so that you can easily track down memory leak and usage. See memory management article.
+1. Component based engine module management.
+1. Service pattern for engine system access.
+1. Shared pointer/object with detained release.
+1. FixedString with db generation. Still need to work on on VS debugger plugin.
+1. Thread library with lock free algorithm support.
+1. Lock free container implementations.
+1. File system wrapper. File device virtualization still need to be done, but simple access include buffered access has done.
+1. Data packaging system. Still working on tools and stuffs.
+1. LOG system.
+1. Asynchronous task management system.
+1. 3D Math with SIMD support.
+1. Engine object with sync/async tick management.
+1. Fully implemented network system including P2P, Relay, and massive multiplayer connection management. UDP and TCP
+1. Supporting Zookeeper connection for dev/rel support.
+1. UnitTest with gtest
