@@ -1,6 +1,8 @@
-# Build 3rd Parties
-All build for 3rd party libraries are included in StormForge3rdParties.sln. Just simple open solution, select mode, and build the solution will do the job.
+# Building 3rd Parties
+All build for 3rd party libraries are included in StormForge3rdParties.sln. Just simple open solution, select mode, and build the solution will do the job. Note that there are 3 types of 3rd parties.
+* Included as source code. Those 3rd party libraries are built from source code. However, if it's included by certain platform building for those platforms are not supported.
+* Included as binary. Some 3rd parties only support as binary release or doesn't have any advantage when you build from source. in that case, the binaries for the library are included.
+* 3rd Party Library which requires install. Usually they are listed prerequisite list.
 
-
-# Buid for Android
+# Building Tools
 
