@@ -6,10 +6,11 @@ For now it's in development and only have system wrapper with useful middle ware
 For now, StormForge covers,
 1. Hierarchical Memory management. Hierarchical memory management gives you better track of memory ownership so that you can easily track down memory leak and usage. See memory management article.
 1. Component based engine module management.
-1. Service pattern for engine system access.
+1. Basic functions for wrapped interface or safe string operations.
 1. Shared pointer/object with detained release.
 1. FixedString with db generation. Still need to work on on VS debugger plugin.
 1. Thread library with lock free algorithm support.
+1. Generic container implementations.
 1. Lock free container implementations.
 1. File system wrapper. File device virtualization still need to be done, but simple access include buffered access has done.
 1. Data packaging system. Still working on tools and stuffs.
