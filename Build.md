@@ -5,4 +5,7 @@ All build for 3rd party libraries are included in StormForge3rdParties.sln. Just
 * 3rd Party Library which requires install. Usually they are listed prerequisite list.
 
 # Building Tools
+Precompiled tool binaries will be downloaded when you download from git. You only need to build tools if you modify tool source. Open StormForgeTools.sln and hit build for tools
+
+# Building Engine
 
