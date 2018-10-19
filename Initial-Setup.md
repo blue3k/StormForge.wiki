@@ -6,6 +6,10 @@
 * JDK jdk7 or higher: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 * Perl: You need perl to build openssl. https://www.activestate.com/activeperl/downloads
 * Cygwin64 with development tool support. https://www.cygwin.com/install.html 
+	- Make sure you selected Development option for cygwin. This will allow you to install make and bash shell program.
+	- This project doesn't need X-window related options, so You may want to disable x-window related stuffs as they are super big and meaningless if you don't use it.
+	- Cygwin should be installed "C:\cygwin64" . I assumed this path and it's referenced in a couple of script files. If you installed on different path you can create a junction.
+		->mklink /J c:\cygwin64 [yourCygwinInstallPath]
 * Any git client with LFS
     * Git command line programs: https://git-scm.com/downloads
     * Git GUI[optional]
