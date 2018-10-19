@@ -9,3 +9,8 @@ Precompiled tool binaries will be downloaded when you download from git. You onl
 
 # Building Engine
 
+# Building Data
+
+	There are two step's of data build. one for pre-code data build which generates code for engine. Network protocol, and result codes are generated at this stage. 
+	
+	Note
