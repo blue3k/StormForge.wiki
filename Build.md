@@ -11,8 +11,7 @@ Precompiled tool binaries will be downloaded when you download from git. You onl
 
 # Building Data
 
-	There are couple of types of data build. 
-	1. Pre-Engine build: This will run some code generator for engine build. Network protocol and Result code
-	1. Post-Engine build: 
-	1. Post-Engine build: 
-
+There are couple of types of data build. 
+ 1. Pre-Engine build: This will run some code generator for engine build. Network protocol and Result code
+ 1. Post-Engine build: 
+ 1. Post-Engine build: 
