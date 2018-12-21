@@ -1,0 +1,22 @@
+# 스톰포지의 네트워크 프로토콜
+
+스톰포지는 로우 레벨 소켓 래퍼를 지원하지 않습니다. 모든 것이 네트워크 연결을 고려한 하이 레벨용으로 구성되었습니다. 핵심 영역을 건드리지 않고 네트워킹의 세부 사항 수정은 불가능하도록 설계하였습니다. 그러나 이를 통해 UDP 및 TCP나 네트워크 유형 전환이 쉽다는 편의성을 제공 받으실 수 있습니다.
+
+클라이언트 측면에서는 적절한 연결 인스턴스를 만들기만 하면 됩니다. ConnectionTCPClient, ConnectionUDPClient 또는 ConnectionMUDPClient 를 선택하실 수 있습니다. TCP와 UDP는 일반적인 네트워크 지식이있는 경우 익숙한 이름일 것 입니다. MUDP는 모바일 환경을 위해 특별히 고안된 UDP 프로토콜입니다. 연결 해제없이 전송 매체 / 라우터 변경 사항을 관리합니다. 그러나 wifi와 같은 네트워크에서 3G로 변경될 때 서버와의 연결 상태를 복구하는 데 최소의 시간을 필요로 합니다.
+
+서버 측면에서는 NetServerTCP, NetServerUDP 또는 NetServerMUDP 중 하나를 선택해야 합니다.
+
+프로토콜 유형을 선택했으면 연결을 통한 메시지 처리만 하면 됩니다. 모든 프로토콜 메시지는 메시지 MessageData 클래스에 묶여 있고 그 데이터의 인터페이스는 프로토콜 컴파일러에 의해 생성될 MessageBase의 하위 클래스에 있습니다.
+
+메시지 설명 xml 파일은 StormForge \ Engine \ Data \ Protocol 폴더에 있습니다. 서버와 클라이언트는 메시지 데이터 설명을 위해 동일한 xml 파일을 공유합니다.
+
+
+로우 레벨 네트워크 IO 처리를 위해 스톰포지는 EPOLL, KQUEUE 및 Windows IOCP를 지원합니다. 이들은 꽤 무거운 네트워크 로드 또한 잘 처리 할 수 ​​있으므로 사용하는 것을 권장합니다.
+
+
+
+# 프로토콜 링크
+
+[1. 클라이언트 <-> 로그인 프런트 엔드 서버 프로토콜 문서] (https://github.com/blue3k/StormForge/blob/master/Doc/Protocol/ProtocolAPIDoc_Login.md)
+
+[2. 클라이언트 <-> 게임 프런트 엔드 서버 프로토콜 문서] (https://github.com/blue3k/StormForge/blob/master/Doc/Protocol/ProtocolAPIDoc_Game.md)
