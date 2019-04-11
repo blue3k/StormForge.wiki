@@ -1,7 +1,7 @@
 # Prerequistes
 
 1. Linux sub system for windows - Tested with Ubuntu 18.04.
-   * You can re
+2. Visual Studio 2017
 
 # Building Tools
 Open StormForgeTools.sln and hit build for tools. Release build will place binaries to proper location so that other script can find it.
