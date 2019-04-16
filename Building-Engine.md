@@ -11,7 +11,6 @@ Open StormForgeTools.sln and hit build for tools. Release build will place binar
 There are couple of types of data build depends on the step of the build process.
  1. Pre-Engine build: buildPreEngineData.cmd, This will build data for engine source code generation such as Network protocol and Result code
  1. Post-Engine build: Not implemented yet
- 1. Post-Engine build: Not implemented yet
 
 
 # For Windows build
@@ -31,7 +30,8 @@ There are couple of types of data build depends on the step of the build process
 
 # For Android
 * cmake 3.10 or later
-* NDK 15 or later with API 23(ver 6.0 marshmellow)
+* NDK 15 or later
+* Android studio with Android SDK API 23(ver 6.0 marshmellow)
 * CMakeAndroidGen.cmd: generate android make file.
 * CMakeAndroidBuild.cmd: run build.
 
