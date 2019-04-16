@@ -30,7 +30,7 @@ There are couple of types of data build depends on the step of the build process
 
 # For Android
 * cmake 3.10 or later
-* NDK 15 or later
+* NDK 15 or later, ANDROID_NDK_ROOT environment should be specified to NDK path
 * Android studio with Android SDK API 23(ver 6.0 marshmellow)
 * CMakeAndroidGen.cmd: generate android make file.
 * CMakeAndroidBuild.cmd: run build.
