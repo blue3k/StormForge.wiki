@@ -1,17 +1,11 @@
 
 # Prerequisites
 * Windows 10 or higher
-* Visual Studio 2017 is required.
+* Visual Studio 2019 is required.
 * Windows SDK 8.1 with 10.0.10240
 * JDK jdk7 or higher: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 * Perl: You need perl to build openssl. https://www.activestate.com/activeperl/downloads
-* Windows subsystem for Linux with Ubuntu 18.04 core.
-* Any git client with LFS
-    * Git command line programs: https://git-scm.com/downloads
-    * Git GUI[optional]
-        * Github client: https://desktop.github.com/
-        * Tortoise: https://tortoisegit.org/download/
-    * Git LFS: https://git-lfs.github.com/
+* Windows subsystem for Linux with Ubuntu 20.04 core.
 
 
 # Download source from git
