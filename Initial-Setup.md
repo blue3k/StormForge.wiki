@@ -3,6 +3,7 @@
 * Windows 10 or higher
 * Visual Studio 2019 is required.
 * Windows SDK 8.1 with 10.0.10240
+* CMake 3.16 or higher
 * JDK jdk7 or higher: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 * Perl: You need perl to build openssl. https://www.activestate.com/activeperl/downloads
 * Windows subsystem for Linux with Ubuntu 20.04 core.
